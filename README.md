@@ -188,8 +188,6 @@ Building an intelligent business operations assistant that automates workflows u
 ---
 
 
----
-
 ## 💻 Coding Profiles & Problem Solving
 
 <div align="center">
@@ -215,7 +213,6 @@ Building an intelligent business operations assistant that automates workflows u
 </a>
 
 </div>
-
 - 🧠 Practicing Data Structures & Algorithms.
 - 💻 Solving coding problems using Java and C++.
 - 📈 Improving problem-solving and logical thinking.
