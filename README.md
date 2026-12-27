@@ -1,6 +1,6 @@
 
 <!-- ========================================= -->
-<!--             TYPING HEADER                 -->
+<!--              TYPING HEADER                -->
 <!-- ========================================= -->
 
 <div align="center">
@@ -8,7 +8,7 @@
 </div>
 
 <!-- ========================================= -->
-<!--                 BANNER                    -->
+<!--                  BANNER                   -->
 <!-- ========================================= -->
 
 <div align="center">
@@ -195,19 +195,19 @@ Building an intelligent business operations assistant that automates workflows u
     <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
   </a>
 
-  <a href="https://www.codechef.com/">
+  <a href="https://www.codechef.com/users/aniruddhdh_2323">
     <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
   </a>
 
-  <a href="https://www.codolio.com/">
+  <a href="https://codolio.com/profile/aniruddhdhsinh16">
     <img src="https://img.shields.io/badge/Codolio-014E59?style=for-the-badge&logo=github&logoColor=white" alt="Codolio"/>
   </a>
 
-  <a href="https://www.geeksforgeeks.org/">
+  <a href="https://www.geeksforgeeks.org/profile/aniruddh1pkt">
     <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/>
   </a>
 
-  <a href="https://codeforces.com/">
+  <a href="https://codeforces.com/profile/aniruddhsinhpc1">
     <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
   </a>
 
@@ -224,7 +224,7 @@ Building an intelligent business operations assistant that automates workflows u
 
 <div align="center">
 
-  <a href="https://www.linkedin.com/in/anirudhdhsinhpc1/">
+  <a href="https://www.linkedin.com/in/aniruddhsinhpc1/">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
 
