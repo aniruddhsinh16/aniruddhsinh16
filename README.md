@@ -187,29 +187,32 @@ Building an intelligent business operations assistant that automates workflows u
 
 ---
 
+
+---
+
 ## 💻 Coding Profiles & Problem Solving
 
 <div align="center">
 
-  <a href="https://leetcode.com/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
-  </a>
+<a href="https://leetcode.com/" target="_blank">
+  <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/>
+</a>
 
-  <a href="https://www.codechef.com/users/aniruddhdh_2323">
-    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
-  </a>
+<a href="https://www.codechef.com/users/aniruddhdh_2323" target="_blank">
+  <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef"/>
+</a>
 
-  <a href="https://codolio.com/profile/aniruddhdhsinh16">
-    <img src="https://img.shields.io/badge/Codolio-014E59?style=for-the-badge&logo=github&logoColor=white" alt="Codolio"/>
-  </a>
+<a href="https://codolio.com/profile/aniruddhdhsinh16" target="_blank">
+  <img src="https://img.shields.io/badge/Codolio-014E59?style=for-the-badge&logo=github&logoColor=white" alt="Codolio"/>
+</a>
 
-  <a href="https://www.geeksforgeeks.org/profile/aniruddh1pkt">
-    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/>
-  </a>
+<a href="https://www.geeksforgeeks.org/profile/aniruddh1pkt" target="_blank">
+  <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/>
+</a>
 
-  <a href="https://codeforces.com/profile/aniruddhsinhpc1">
-    <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
-  </a>
+<a href="https://codeforces.com/profile/aniruddhsinhpc1" target="_blank">
+  <img src="https://img.shields.io/badge/Codeforces-1F8ACB?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces"/>
+</a>
 
 </div>
 
@@ -218,7 +221,6 @@ Building an intelligent business operations assistant that automates workflows u
 - 📈 Improving problem-solving and logical thinking.
 - 🎯 Working towards competitive programming and placement preparation.
 
----
 
 ## 📬 Let's Connect
 
